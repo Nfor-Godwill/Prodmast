@@ -1,0 +1,535 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Aeonik TRIAL;
+    font-size: 1rem;
+    background-color: #f5f7f9;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 3rem;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+.nav-list {
+    display: flex;
+    gap: 4rem;
+    font-weight: bold;
+}
+
+.nav-list ul {
+    list-style: none;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #153f45;
+}
+
+.nav-list a:hover {
+    border-bottom: 2px #153f45 solid;
+    padding-bottom: 0.5rem;
+}
+
+.sign {
+    background-color: #153f45;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50rem;
+}
+
+.sign a {
+    text-decoration: none;
+    color: #f5f7f9;
+}
+
+.sign:hover {
+    background-color: #0a2327;
+}
+
+.hero {
+    margin-top: 3rem;
+    margin: 2rem 3rem;
+}
+
+.herosub {
+    text-align: center;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.subtext {
+    font-weight: 200;
+    margin-bottom: 2rem;
+}
+
+.cta1 a {
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+.get {
+    background-color: #153f45;
+    padding: 0.75rem 1.5rem;
+    color: #f5f7f9;
+    border-radius: 50rem;
+}
+
+.get:hover {
+    background-color: #0a2327;
+}
+
+.demo {
+    background-color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    color: #153f45;
+    border-radius: 50rem;
+}
+
+.reviews {
+    margin-top: 3rem;
+}
+
+.rating p {
+    text-align: center;
+    margin-bottom: -2rem;
+}
+
+.charts {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.image-container img {
+    max-width: fit-content;
+    background-color: #0a2327;
+    border-radius: 1rem;
+    width: 15rem;
+    height: 20rem;
+}
+
+.esteem {
+    max-width: 100%;
+    width: 10rem;
+    height: 15rem;
+    background-color: #153f45;
+    text-align: center;
+    border-radius: 1rem;
+    color: #f5f7f9;
+    padding: 4rem 1rem;
+}
+
+.esteem p {
+    font-weight: 200;
+}
+
+.esteem h2 {
+    font-size: 2rem;
+}
+
+.projects {
+    max-width: 100%;
+    width: 15rem;
+    height: 12rem;
+    background-color: #ffffff;
+    text-align: center;
+    border-radius: 1rem;
+    padding: 4rem 2rem;
+    text-align: left;
+}
+
+.projects h2 {
+    font-size: 2rem;
+}
+
+.projects .total {
+    font-weight: 500;
+}
+
+.projects p {
+    font-weight: 200;
+}
+
+.years {
+    max-width: 100%;
+    width: 10rem;
+    height: 15rem;
+    background-color: #e2ffc8;
+    text-align: center;
+    border-radius: 1rem;
+    color: #153f45;
+    padding: 4rem 1rem;
+}
+
+.years h2 {
+    font-size: 2rem;
+}
+
+.efficiency {
+    max-width: 100%;
+    background-color: #0a2327;
+    border-radius: 1rem;
+    width: 15rem;
+    height: 20rem;
+    color: #f5f7f9;
+    padding: 0rem 2rem;
+    padding-top: 14rem;
+}
+
+.second-hero {
+    /* max-height: 100%; */
+    margin-top: 5rem;
+    background-color: #0c363c;
+}
+
+.services {
+    padding-top: 5rem;
+    text-align: center;
+    color: #f5f7f9;
+}
+
+.services h2 {
+    font-size: 2.25rem;
+}
+
+.services p {
+    font-weight: 200;
+    margin-top: 1rem;
+}
+
+.hero-cart1 {
+    margin: 2rem 3rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-cart2 {
+    margin: 2rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 5rem;
+}
+
+
+.cart {
+    background-color: #143e44;
+    color: #f5f7f9;
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 1rem;
+    width: 23.5rem;
+    height: 15rem;
+    padding: 7rem 2rem;
+}
+
+.cart p {
+    font-weight: 200;
+    margin-top: 1rem;
+}
+
+.icon-prod {
+    font-size: 2rem;
+}
+
+.hero-third {
+    margin: 5rem 3rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.total-project {
+    max-width: 100%;
+    width: 35rem;
+    height: 28.5rem;
+    background-color: #ffffff;
+    text-align: center;
+    border-radius: 1rem;
+    padding: 4rem 2rem;
+    text-align: left;
+}
+
+.benefits h2 {
+    font-size: 2rem;
+}
+
+.benefits p {
+    margin-top: 2rem;
+    font-weight: 200;
+}
+
+.boost {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.point p {
+    font-weight: 200;
+    margin-top: 1rem;
+}
+
+.fa-solid fa-circle-check {
+    font-size: 1rem;
+    color: #153f45;
+}
+
+.hero-fourth {
+    background-color: black;
+    color: #f5f7f9;
+    padding-bottom: 3rem;
+}
+
+.plan {
+    padding-top: 5rem;
+    text-align: center;
+}
+
+.plan h2 {
+    font-size: 2rem;
+}
+
+.plan p {
+    margin-top: 2rem;
+    font-weight: 200;
+    font-size: 0.75rem;
+}
+
+.package {
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+    background-color: #1f2326;
+    max-width: 100%;
+    width: 28rem;
+    height: 30rem;
+    border-radius: 1.5rem;
+}
+
+.starter {
+    padding: 2rem;
+}
+
+.starter h2 {
+    padding-bottom: 1rem;
+}
+
+.starter p {
+    font-weight: 200;
+    padding-bottom: 1rem;
+}
+
+.month {
+    font-size: 0.75rem;
+    font-weight: 200;
+}
+
+.start {
+    border: 1px #e5ffce solid;
+    border-radius: 50rem;
+    padding: 1rem 1.25rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.start a {
+    text-decoration: none;
+    color: #f5f7f9;
+}
+
+.fea p {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.prod {
+    display: flex;
+    gap: 2rem;
+}
+
+.prod i {
+    font-size: 0.75rem;
+}
+
+.prod p {
+    text-align: left;
+    margin-bottom: 0rem;
+}
+
+.flexible {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.professional {
+    background-color: #0c363c;
+    padding: 3rem;
+    /* max-width: 100%; */
+    width: 58rem;
+    height: 15rem;
+    border-radius: 1rem;
+    margin: auto;
+
+}
+
+.professional h2 {
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.professional p {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-weight: 200;
+}
+
+.cta2 {
+    text-align: center;
+    background-color: #e5ffce;
+    border-radius: 50rem;
+    padding: 1rem 1.5rem;
+    max-width: 100%;
+    width: 10rem;
+    margin: 0 auto;
+}
+
+.cta2 a {
+    text-decoration: none;
+    color: #0c363c;
+}
+
+.hero-fifth {
+    margin: 3rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 2rem;
+}
+
+.hero-fifth h2 {
+    font-size: 2.5rem;
+    padding-bottom: 1rem;
+}
+
+.hero-fifth p {
+    font-weight: 200;
+    padding-bottom: 3rem;
+
+}
+
+
+.hero-fifth a {
+    text-decoration: none;
+    color: #153f45;
+    background-color: #e5ffce;
+    padding: 1rem 1.5rem;
+    font-weight: bold;
+    border-radius: 50rem;
+}
+
+.empower {
+    margin-top: 5rem;
+    width: 35rem;
+}
+
+.icons {
+    background-color: #e2ffc8;
+    padding: 10rem 15rem;
+    border-radius: 1rem;
+}
+
+.sixth {
+    background-color: #153f45;
+    color: #f5f7f9;
+    text-align: center;
+    padding: 8rem 0;
+}
+
+.sixth h2 {
+    font-size: 2rem;
+    padding-bottom: 1rem;
+}
+
+.sixth p {
+    font-weight: 200;
+    padding-bottom: 3rem;
+}
+
+.sixth a {
+    text-decoration: none;
+    color: #153f45;
+    background-color: #e5ffce;
+    padding: 1rem 1.5rem;
+    font-weight: bold;
+    border-radius: 50rem;
+}
+
+.footer-about {
+    padding: 3rem 3rem;
+    background-color: black;
+    color: #f5f7f9;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 3rem;
+    border-bottom: #e2ffc8 solid 1px;
+}
+
+.footer h2 {
+    font-weight: 500;
+    padding-bottom: 1rem;
+}
+
+.about-logo {
+    max-width: 100%;
+    width: 12rem;
+}
+
+.about-logo p {
+    font-weight: 100;
+
+}
+
+.links li {
+    list-style: none;
+}
+
+.links a {
+    text-decoration: none;
+    color: #f5f7f9;
+    font-weight: 100;
+    line-height: 2rem;
+}
+
+.getin a {
+    text-decoration: none;
+    color: #f5f7f9;
+    font-weight: 200;
+
+}
+
+.copyright {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 100;
+    padding-top: 2rem;
+}
+
+.terms {
+    display: flex;
+    gap: 3rem;
+    font-weight: 50;
+}
